@@ -1,5 +1,5 @@
-ICU In-Hospital Mortality Prediction System
-#Project Overview
+# **ICU In-Hospital Mortality Prediction System**
+# Project Overview
 This project addresses a critical challenge in healthcare: predicting in-hospital mortality for ICU patients using structured Electronic Health Record (EHR) data. By leveraging machine learning and deep learning, the system identifies high-risk patients, allowing for better resource allocation and clinical decision-making.
 
 The project is built around three core pillars:
@@ -10,7 +10,7 @@ Engineering Excellence: Implementing a modular, reproducible preprocessing pipel
 
 Explainability: Using SHAP to move beyond "black-box" predictions and provide clinically interpretable insights.
 
-#Key Features
+# Key Features
 End-to-End Pipeline: Automated data cleaning, imputation, and feature scaling using Scikit-learn Pipelines.
 
 Hybrid Modeling: Comparison of XGBoost (for tabular data efficiency) and LSTM (for temporal/time-series patterns).
@@ -19,7 +19,7 @@ Model Interpretability: Integration of a SHAP TreeExplainer to visualize the imp
 
 Performance Metrics: Evaluation focused on ROC-AUC and Precision-Recall to account for the class imbalance inherent in mortality datasets.
 
-#Technical Stack
+# Technical Stack
 Language: Python
 
 Environment: Google Colab / Jupyter Notebook
@@ -32,7 +32,7 @@ Explainability: SHAP
 
 Data Handling: Pandas, NumPy, Matplotlib, Seaborn
 
-#Project Structure & Execution
+# Project Structure & Execution
 Data Preprocessing: Handled 180+ features, including vitals and lab results. Used SimpleImputer and StandardScaler within a ColumnTransformer.
 
 Exploratory SHAP Analysis: Conducted an initial XGBoost run to generate SHAP summary plots, identifying the top clinical drivers of mortality.
@@ -50,7 +50,7 @@ XGBoost vs. LSTM: While LSTMs are theoretically superior for time-series data, I
 
 Class Imbalance: Mortality is a "rare event" in this data. I prioritized the PR-Curve over standard accuracy to ensure the model effectively identifies the minority class (high-risk patients) without excessive false positives.
 
-#Attribution
+# Attribution
 Primary Contributor: Aditi Agrawal
 
 I was responsible for the entire ML lifecycle in this project, including:
@@ -61,7 +61,7 @@ Implementing the SHAP interpretability layer.
 
 Architecting and tuning the XGBoost and LSTM models.
 
-#How to Run
+# How to Run
 Clone this repository.
 
 Open the .ipynb file in Google Colab or a local Jupyter environment.
